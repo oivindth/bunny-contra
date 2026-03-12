@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(open /Users/oivind/repos/temp/bunny-contra/index.html)",
+      "Bash(git init:*)"
+    ]
+  }
+}

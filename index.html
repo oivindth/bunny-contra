@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Easter Commando: Garden Defense</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- Start Screen -->
+    <div id="start-screen" class="screen">
+      <h1>Easter Commando</h1>
+      <h2>Garden Defense</h2>
+      <div class="instructions">
+        <p><strong>Arrow Keys / WASD</strong> — Move</p>
+        <p><strong>Space</strong> — Jump</p>
+        <p><strong>J</strong> — Shoot &nbsp; <strong>K</strong> — Shoot Up</p>
+        <p><strong>Up Arrow / W</strong> — Aim Up (while shooting)</p>
+      </div>
+      <p class="tagline">Defend the garden from evil chickens and rotten eggs!</p>
+      <button id="start-btn" class="game-btn">START GAME</button>
+      <div id="start-highscore" class="highscore-display"></div>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="gameover-screen" class="screen hidden">
+      <h1 id="gameover-title">GAME OVER</h1>
+      <div id="final-score-display"></div>
+      <div id="new-highscore" class="hidden">★ NEW HIGH SCORE! ★</div>
+      <button id="restart-btn" class="game-btn">PLAY AGAIN</button>
+    </div>
+
+    <!-- HUD -->
+    <div id="hud" class="hidden">
+      <div id="hud-left">
+        <div id="hud-health"></div>
+        <div id="hud-weapon">🥕 Carrot Blaster</div>
+      </div>
+      <div id="hud-center">
+        <div id="hud-timer">1:30</div>
+      </div>
+      <div id="hud-right">
+        <div id="hud-score">Score: 0</div>
+        <div id="hud-highscore">Best: 0</div>
+      </div>
+    </div>
+
+    <!-- Mobile Controls -->
+    <div id="mobile-controls" class="hidden">
+      <div id="mobile-left-group">
+        <button class="mobile-btn" id="btn-left">◀</button>
+        <button class="mobile-btn" id="btn-right">▶</button>
+      </div>
+      <div id="mobile-right-group">
+        <button class="mobile-btn" id="btn-jump">⬆</button>
+        <button class="mobile-btn" id="btn-shoot">🔫</button>
+        <button class="mobile-btn" id="btn-shoot-up">⬆🔫</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
